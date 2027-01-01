@@ -1,16 +1,20 @@
-## Hi there 👋
+# Ekula Praveen Kumar
 
-<!--
-**Veentraa/Veentraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in cybersecurity, mostly with Microsoft 365, for organizations that don't have a big security team. On my own time, I research malware detection and build security tools that small teams can run.
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **A desktop app for people who manage several Microsoft 365 tenants.** It's meant to take over the routine checks. Not released yet.
+- **Malware detection when labeled samples are scarce:** what works, and how fast it goes out of date.
+
+### Start here
+
+- **[Does a small quantum model beat classical ones at catching malware?](https://github.com/Veentraa/hybrid-quantum-malware-detection)** Not in my tests. A classical model of the same size did just as well. All the code and every result are there.
+- **[Five Microsoft 365 tenants, 780 security checks a year](https://ekulapraveenkumar.medium.com/five-microsoft-365-tenants-780-security-checks-a-year-89cf65a7a797)** A 2-minute read on why settings drift apart. The [full article](https://ekulapraveenkumar.veentraa.com/writing/many-microsoft-365-tenants-one-baseline) has the baseline and references.
+- **[All my papers, in plain language](https://ekulapraveenkumar.veentraa.com/papers)** Each one opens with the question it answers and a short version.
+
+### Get in touch
+
+If you look after several Microsoft 365 tenants, I'd like to hear how you keep them in line. If you find a mistake in my code or results, please open an issue.
+
+[Website](https://ekulapraveenkumar.veentraa.com) | [LinkedIn](https://www.linkedin.com/in/ekulapraveenkumar) | [ORCID](https://orcid.org/0009-0008-3350-6485) | [Email](mailto:ekulapraveenkumar@gmail.com)
