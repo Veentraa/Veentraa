@@ -13,6 +13,10 @@ I work in cybersecurity, mostly with Microsoft 365, for organizations that don't
 - **[Five Microsoft 365 tenants, 780 security checks a year](https://ekulapraveenkumar.medium.com/five-microsoft-365-tenants-780-security-checks-a-year-89cf65a7a797)** A 2-minute read on why settings drift apart. The [full article](https://ekulapraveenkumar.veentraa.com/writing/many-microsoft-365-tenants-one-baseline) has the baseline and references.
 - **[All my papers, in plain language](https://ekulapraveenkumar.veentraa.com/papers)** Each one opens with the question it answers and a short version.
 
+### Free tool
+
+- **[How safe is your WordPress website?](https://ekulapraveenkumar.veentraa.com/tools/website-self-assessment/)** Tick what you already have out of 16 controls, and get a 30-day action plan for the rest. No sign-up, and nothing you enter leaves your browser. ([Code](https://github.com/Veentraa/wordpress-security-self-assessment))
+
 ### Get in touch
 
 If you look after several Microsoft 365 tenants, I'd like to hear how you keep them in line. If you find a mistake in my code or results, please open an issue.
